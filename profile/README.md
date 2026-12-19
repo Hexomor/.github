@@ -8,7 +8,7 @@ Hexomor builds open source tools that make AI systems safer to use.
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| [Toolgrant](https://github.com/hexomor/toolgrant) | A gateway that decides which tools an AI agent may use, and records every call | Early development |
+| [Toolgrant](https://github.com/hexomor/toolgrant) | A gateway that decides which tools an AI agent may use, and records every call | Public beta |
 
 ## Get involved
 
